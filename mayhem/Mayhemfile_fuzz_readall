@@ -1,0 +1,10 @@
+project: savantenvs/coin
+target: fuzz_readall
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_readall/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_readall
+    libfuzzer: true
+    timeout: 6
+    max_length: 100000

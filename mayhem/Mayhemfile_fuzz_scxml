@@ -1,0 +1,10 @@
+project: savantenvs/coin
+target: fuzz_scxml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_scxml/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_scxml
+    libfuzzer: true
+    timeout: 6
+    max_length: 65536

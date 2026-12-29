@@ -1,0 +1,10 @@
+project: savantenvs/coin
+target: fuzz_convert
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_convert/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_convert
+    libfuzzer: true
+    timeout: 10
+    max_length: 100000

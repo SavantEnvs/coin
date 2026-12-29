@@ -1,0 +1,10 @@
+project: savantenvs/coin
+target: fuzz_xml_dom
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xml_dom/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_xml_dom
+    libfuzzer: true
+    timeout: 5
+    max_length: 4096
